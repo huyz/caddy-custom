@@ -82,7 +82,7 @@ jobs:
         uses: snok/container-retention-policy@d3bdcf5ce9b05f685154e4a16c39233b245e3d53 # v3.1.0
         with:
           image-names: caddy*
-          cut-off: 1 week ago UTC
-          keep-at-least: 3
-          account-type: personal
+          cut-off: 1w
+          keep-n-most-recent: 3
+          account: user
           token: ${{ secrets.PAT }}
